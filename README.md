@@ -1,4 +1,4 @@
-# 10789-MDS
+# 10789 - Metodologias de Desenvolvimento de Software
 
 isto será enventualmente desenvolvido...
 
