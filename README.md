@@ -1,6 +1,6 @@
 # 10789 - Metodologias de Desenvolvimento de Software
 
-isto será enventualmente desenvolvido...
+isto será eventualmente desenvolvido...
 
 xoxo,
 gossip girl
