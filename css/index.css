@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Betania+Patmos+GDL&family=Dawning+of+a+New+Day&family=Sacramento&display=swap');
+
+.ibm-plex-serif-bold {
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.charis-sil-bold-italic {
+    font-family: "Charis SIL", serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.neuton-regular {
+    font-family: "Neuton", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.neuton-bold {
+    font-family: "Neuton", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.neuton-regular-italic {
+    font-family: "Neuton", serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+}
+
+body {
+    background: linear-gradient(to right, silver, aliceblue);
+}
+
+header {
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+}
+
+.mini_logo {
+    width: 125px;
+    border-radius: 8px;
+    box-shadow: 2px 3px 10px rgba(173, 173, 173, 0.582);
+}
+
+header h1 {
+    padding-top: 10px;
+    font-size: 55px;
+    color: aliceblue;
+}
+
+main h2 {
+    font-size: 45px;
+    text-align: center;
+    color: aliceblue;
+}
+
+main h3 {
+    font-size: 30px;
+    text-align: center;
+    color: aliceblue;
+}
+
+main h5 {
+    color: grey;
+    text-align: center;
+}
+
+main p {
+    font-size: 24px;
+    color: whitesmoke;
+}
+
+section {
+    margin-top: 50px;
+}
+
+.section-background-0 {
+    background-color: black;
+}
+
+.text-about {
+    width: 75%;
+    text-align: justify;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 10px;
+}
+
+.card {
+    width: 75%;
+    margin-left: 12.5%;
+    background-color: silver;
+    border-style: none;
+}
+
+.card p {
+    color: black;
+    font-size: 24px;
+}
+
+.form-label {
+    color: aliceblue;
+}
+
+.btn {
+    display: block;
+    margin: 0 auto;
+}
